@@ -1,0 +1,2 @@
+-keep class es.ligera.yt.MainActivity { *; }
+-keep class es.ligera.yt.EmbedActivity { *; }
